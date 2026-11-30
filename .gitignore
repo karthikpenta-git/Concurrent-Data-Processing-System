@@ -1,0 +1,13 @@
+
+# Java compiled files
+*.class
+
+# Generated output files
+results.txt
+
+# Go compiled files
+*.exe
+*.out
+
+# IDE files
+.vscode/
